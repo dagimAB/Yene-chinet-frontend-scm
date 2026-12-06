@@ -1,0 +1,49 @@
+# Node / web
+node_modules/
+dist/
+build/
+.vercel/
+*.tsbuildinfo
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+**/ephemeral/
+**/generated_plugin_registrant.*
+**/generated_plugins.cmake
+**/.symlinks/
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/app/build/
+**/upload-keystore.jks
+**/*.jks
+**/*.keystore
+**/google-services.json
+
+# iOS / macOS
+ios/Pods/
+macos/Pods/
+
+# Test artifacts
+test-results/
+playwright-report/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+*serviceAccount*.json
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
