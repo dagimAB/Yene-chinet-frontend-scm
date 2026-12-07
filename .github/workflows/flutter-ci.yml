@@ -1,0 +1,43 @@
+name: flutter-ci
+
+on:
+  push:
+    branches: [main, "feature/**", "cr/**"]
+    paths:
+      - "mobile_customer/**"
+      - "mobile_driver/**"
+      - ".github/workflows/flutter-ci.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "mobile_customer/**"
+      - "mobile_driver/**"
+      - ".github/workflows/flutter-ci.yml"
+
+jobs:
+  analyze-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [mobile_customer, mobile_driver]
+    defaults:
+      run:
+        working-directory: ${{ matrix.app }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Test
+        run: flutter test
