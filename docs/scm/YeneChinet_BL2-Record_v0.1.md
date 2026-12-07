@@ -10,7 +10,7 @@
 | Established by | Dagim Abraham (Configuration Manager) |
 | Approved by | Dagim Abraham (Project Manager) |
 | Test evidence by | Bayisa Daba (Backend), Abraham Shimels (Mobile and Web) |
-| CIs included | All CIs as they stand at release v1.0 (33 of 35) |
+| CIs included | All CIs as they stand at release v1.0 (31 of 35) |
 | CRs included | None |
 | Related release | v1.0: initial working system |
 | Known issues | *to be recorded at release* |
@@ -19,6 +19,7 @@
 
 ## CIs included at v1.0
 
-The register at v1.0 lists every CI except YC-DOC-008 (audit report) and YC-DOC-009 (final
-report), which are produced after BL3. The CM copies the version of each CI from
-`YeneChinet_CIRegister_v1.0.md` into this record when the tag is created.
+The register at v1.0 lists every CI except YC-DOC-006 (release notes, v1.1) and
+YC-DOC-007, YC-DOC-008 and YC-DOC-009 (final documents), which are produced at or after BL3.
+The CM copies the version of each CI from `YeneChinet_CIRegister_v1.1.md` into this record
+when the tag is created.

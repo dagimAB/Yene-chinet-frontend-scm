@@ -1,6 +1,7 @@
 # Software Configuration Management (SCM) records
 
-This folder holds the controlled SCM documents for the Yene-Chinet platform.
+This folder holds the controlled SCM documents for the Yene-Chinet platform. The PDF is the
+controlled copy; editable Markdown sources use the `YeneChinet_*` names in this folder.
 
 ## Repositories
 
@@ -18,13 +19,13 @@ This folder holds the controlled SCM documents for the Yene-Chinet platform.
 | CI ID | Document | File | Version |
 |---|---|---|---|
 | YC-DOC-001 | Software Configuration Management Plan | `YeneChinet_SCMP_v1.0.pdf` | 1.0 |
-| YC-DOC-002 | Configuration Identification and CI register | `YeneChinet_CID_v1.0.pdf` | 1.0 |
-| YC-DOC-002 | CI register (editable) | `YeneChinet_CIRegister_v1.0.md` | 1.0 |
-| YC-DOC-003 | Change request log | `YeneChinet_CR-Log_v0.1.md` | 0.1 |
-| YC-DOC-003 | Change log | `YeneChinet_ChangeLog_v0.1.md` | 0.1 |
-| YC-DOC-004 | Baseline record BL1 | `YeneChinet_BL1-Record_v0.1.md` | 0.1 |
-| YC-DOC-004 | Baseline record BL2 | `YeneChinet_BL2-Record_v0.1.md` | 0.1 |
-| YC-DOC-004 | Baseline record BL3 | `YeneChinet_BL3-Record_v0.1.md` | 0.1 |
+| YC-DOC-002 | Configuration Identification | `YeneChinet_CID_v1.0.pdf` | 1.0 |
+| YC-DOC-002 | CI register | [PDF](<Yene-Chinet CI Register.pdf>) | 1.1 |
+| YC-DOC-003 | Change request log | [PDF](<Yene-Chinet Change Request Log.pdf>) | 0.1 |
+| YC-DOC-003 | Change log | [PDF](<Yene-Chinet Change Log.pdf>) | 0.1 |
+| YC-DOC-004 | Baseline record BL1 | [PDF](<Baseline Record BL1.pdf>) | 0.1 |
+| YC-DOC-004 | Baseline record BL2 | [PDF](<Baseline Record BL2.pdf>) | 0.1 |
+| YC-DOC-004 | Baseline record BL3 | [PDF](<Baseline Record BL3.pdf>) | 0.1 |
 
 ## Team
 
