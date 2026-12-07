@@ -2,9 +2,9 @@
 
 Document ID: YC-DOC-003
 Version: 0.1
-Status: Draft
+Status: Approved
 Maintained by: Dagim Abraham (Configuration Manager)
-Date: 06 December 2026
+Date: 07 December 2026
 
 The CCB has three members: the PM (chair), the CM and one developer. Decisions are by
 majority and are recorded here. States: Submitted -> Under evaluation -> Approved /
@@ -31,3 +31,5 @@ Rejected / Deferred -> Implemented -> Verified -> Closed.
 - After merge, the CM moves the CR to Implemented, records the PR, and updates the change log
   and the CI register.
 - QA verifies the change and the CR is closed.
+- The BL1 PDF finalization and the initial implementation merges (PR #1, PR #6) were not
+  change requests; they are recorded in the change log.
