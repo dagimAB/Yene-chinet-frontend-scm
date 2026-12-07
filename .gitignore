@@ -24,10 +24,15 @@ android/app/build/
 **/*.jks
 **/*.keystore
 **/google-services.json
+**/key.properties
 
 # iOS / macOS
 ios/Pods/
 macos/Pods/
+**/GoogleService-Info.plist
+**/*.p12
+**/*.pem
+**/*.mobileprovision
 
 # Test artifacts
 test-results/
