@@ -27,6 +27,12 @@ controlled copy; editable Markdown sources use the `YeneChinet_*` names in this 
 | YC-DOC-004 | Baseline record BL2 | [PDF](<Baseline Record BL2.pdf>) | 0.1 |
 | YC-DOC-004 | Baseline record BL3 | [PDF](<Baseline Record BL3.pdf>) | 0.1 |
 
+## Supporting documents
+
+| Document | File | Date |
+|---|---|---|
+| SCM Tool Identification and Mapping (Group Assignment, Group 10) | [PDF](scm-Tool-Identification-and-Mapping.pdf) | 15 December 2026 |
+
 ## Team
 
 | Member | Student ID | Roles |
